@@ -5,7 +5,6 @@ class ApprovalChime < Formula
   sha256 "1f9dfd0e191ec71e1f727d0cd125872914514c7a01955622b68f16ddf26ecffc"
   license "MIT"
 
-  depends_on xcode: :build
   depends_on :macos
 
   def install
